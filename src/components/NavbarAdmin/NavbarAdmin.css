@@ -1,0 +1,84 @@
+/* Navbar Admin */
+.navbar-admin {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 240px;
+  height: 70px;
+  background: rgba(80, 30, 30, 0.95);
+  backdrop-filter: blur(10px);
+  z-index: 100;
+  transition: left 0.3s ease;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-collapsed .navbar-admin {
+  left: 80px;
+}
+
+.navbar-admin-content {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0 2rem;
+}
+
+.navbar-admin-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.navbar-admin-btn {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.navbar-admin-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: scale(1.05);
+}
+
+.navbar-admin-user {
+  width: auto;
+  padding: 0 1.25rem;
+  border-radius: 25px;
+  gap: 0.625rem;
+}
+
+.navbar-admin-username {
+  font-size: 0.95rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar-admin {
+    left: 0;
+  }
+
+  .navbar-admin-content {
+    padding: 0 1rem;
+  }
+
+  .navbar-admin-username {
+    display: none;
+  }
+
+  .navbar-admin-user {
+    width: 45px;
+    padding: 0;
+    border-radius: 50%;
+  }
+}

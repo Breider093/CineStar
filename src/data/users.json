@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "nombre": "Juan Pérez",
+      "email": "cliente@cinestar.com",
+      "password": "cliente123",
+      "rol": "Cliente",
+      "avatar": null
+    },
+    {
+      "id": 2,
+      "nombre": "María García",
+      "email": "admin@cinestar.com",
+      "password": "admin123",
+      "rol": "Administrador",
+      "avatar": null
+    },
+    {
+      "id": 3,
+      "nombre": "Carlos Rodríguez",
+      "email": "cajero@cinestar.com",
+      "password": "cajero123",
+      "rol": "Cajero",
+      "avatar": null
+    }
+  ]
+}

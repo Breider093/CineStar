@@ -1,0 +1,371 @@
+/* Container */
+.boletos-container {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  margin-left: 240px;
+  transition: margin-left 0.3s ease;
+  background: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%);
+}
+
+.boletos-container.sidebar-collapsed {
+  margin-left: 80px;
+}
+
+/* Content */
+.boletos-content {
+  position: relative;
+  z-index: 10;
+  padding: 120px 3rem 3rem 3rem;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+/* Title */
+.boletos-title {
+  color: white;
+  font-size: 3rem;
+  font-weight: 300;
+  text-align: center;
+  margin-bottom: 2rem;
+  letter-spacing: 1px;
+}
+
+/* Tabs */
+.boletos-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 0;
+  margin-bottom: 3rem;
+}
+
+.tab-btn {
+  background: linear-gradient(135deg, #c44b9e 0%, #e67e3c 100%);
+  border: none;
+  color: white;
+  padding: 1rem 3rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.tab-btn:first-child {
+  border-radius: 10px 0 0 10px;
+}
+
+.tab-btn:last-child {
+  border-radius: 0 10px 10px 0;
+}
+
+.tab-btn.active {
+  background: linear-gradient(135deg, #e67e3c 0%, #c44b9e 100%);
+  box-shadow: 0 4px 15px rgba(230, 126, 60, 0.5);
+}
+
+.tab-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* Carousel Container */
+.carousel-container {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 3rem;
+  position: relative;
+}
+
+.carousel-btn {
+  background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+  border: none;
+  color: white;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(231, 76, 60, 0.4);
+  flex-shrink: 0;
+}
+
+.carousel-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(231, 76, 60, 0.6);
+}
+
+/* Tickets Wrapper */
+.tickets-wrapper {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  flex: 1;
+  overflow: hidden;
+}
+
+/* Ticket Card */
+.ticket-card {
+  background: white;
+  border-radius: 20px;
+  padding: 1.5rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  position: relative;
+  overflow: visible;
+}
+
+/* Ticket Header */
+.ticket-header {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  align-items: flex-start;
+}
+
+.ticket-poster {
+  width: 80px;
+  height: 100px;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.ticket-movie-info {
+  flex: 1;
+}
+
+.ticket-movie-title {
+  color: #1a1a1a;
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin: 0 0 0.25rem 0;
+}
+
+.ticket-movie-subtitle {
+  color: #666;
+  font-size: 0.95rem;
+  margin: 0 0 0.25rem 0;
+}
+
+.ticket-movie-duration {
+  color: #999;
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+/* Ticket Section */
+.ticket-section {
+  margin-bottom: 1rem;
+}
+
+.ticket-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.ticket-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.ticket-field.full-width {
+  grid-column: 1 / -1;
+}
+
+.field-label {
+  color: #666;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.field-value {
+  color: #1a1a1a;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+/* Ticket Divider */
+.ticket-divider {
+  height: 1px;
+  background: repeating-linear-gradient(
+    to right,
+    #ddd 0px,
+    #ddd 10px,
+    transparent 10px,
+    transparent 15px
+  );
+  margin: 1.5rem 0;
+  position: relative;
+}
+
+/* Barcode */
+.ticket-barcode {
+  margin-top: 1.5rem;
+  padding: 1rem 0;
+  display: flex;
+  justify-content: center;
+}
+
+.barcode-svg {
+  width: 100%;
+  max-width: 250px;
+  height: 50px;
+}
+
+/* Ticket Circles */
+.ticket-circle {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(135deg, #2d2d2d 0%, #1a1a1a 100%);
+  border-radius: 50%;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.ticket-circle.left {
+  left: -20px;
+}
+
+.ticket-circle.right {
+  right: -20px;
+}
+
+/* Actions */
+.boletos-actions {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.action-btn {
+  padding: 1.25rem 4rem;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.action-btn.confirmar {
+  background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+  color: white;
+}
+
+.action-btn.confirmar:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(231, 76, 60, 0.6);
+}
+
+.action-btn.cancelar {
+  background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+  color: white;
+}
+
+.action-btn.cancelar:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(231, 76, 60, 0.6);
+}
+
+/* Responsive */
+@media (max-width: 1400px) {
+  .tickets-wrapper {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 1024px) {
+  .boletos-content {
+    padding: 100px 2rem 2rem 2rem;
+  }
+
+  .boletos-title {
+    font-size: 2.5rem;
+  }
+
+  .tickets-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .carousel-btn {
+    width: 50px;
+    height: 50px;
+  }
+}
+
+@media (max-width: 768px) {
+  .boletos-container,
+  .boletos-container.sidebar-collapsed {
+    margin-left: 0;
+  }
+
+  .boletos-content {
+    padding: 100px 1.5rem 2rem 1.5rem;
+  }
+
+  .boletos-title {
+    font-size: 2rem;
+  }
+
+  .boletos-tabs {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .tab-btn:first-child {
+    border-radius: 10px 10px 0 0;
+  }
+
+  .tab-btn:last-child {
+    border-radius: 0 0 10px 10px;
+  }
+
+  .carousel-container {
+    flex-direction: column;
+  }
+
+  .carousel-btn {
+    display: none;
+  }
+
+  .boletos-actions {
+    flex-direction: column;
+  }
+
+  .action-btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .boletos-title {
+    font-size: 1.75rem;
+  }
+
+  .ticket-card {
+    padding: 1rem;
+  }
+
+  .ticket-poster {
+    width: 60px;
+    height: 80px;
+  }
+
+  .ticket-movie-title {
+    font-size: 1.1rem;
+  }
+
+  .tab-btn {
+    padding: 0.75rem 2rem;
+    font-size: 1rem;
+  }
+}

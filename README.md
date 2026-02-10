@@ -9,3 +9,4 @@ npm install
 npm run dev
 ```
 # CineStar
+# CineStar

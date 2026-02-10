@@ -1,0 +1,355 @@
+/* Container */
+.page-container {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  margin-left: 240px;
+  transition: margin-left 0.3s ease;
+  background: linear-gradient(135deg, #1a1a1a 0%, #0a0a0a 100%);
+}
+
+.page-container.sidebar-collapsed {
+  margin-left: 80px;
+}
+
+/* Content */
+.funciones-content {
+  position: relative;
+  z-index: 10;
+  padding: 120px 3rem 3rem 3rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Title */
+.funciones-title {
+  color: white;
+  font-size: 3rem;
+  font-weight: 300;
+  text-align: center;
+  margin-bottom: 2rem;
+  letter-spacing: 1px;
+}
+
+/* Header */
+.funciones-header {
+  margin-bottom: 2rem;
+}
+
+.nueva-funcion-btn {
+  background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+  border: none;
+  color: white;
+  padding: 0.9rem 2rem;
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(231, 76, 60, 0.3);
+}
+
+.nueva-funcion-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(231, 76, 60, 0.5);
+}
+
+/* Table Container */
+.funciones-table-container {
+  background: linear-gradient(135deg, #e8e8e8 0%, #d0d0d0 100%);
+  border-radius: 20px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+/* Table */
+.funciones-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.funciones-table thead tr {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+.funciones-table th {
+  padding: 1rem;
+  text-align: left;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #2c3e50;
+  text-transform: capitalize;
+  border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+}
+
+.funciones-table tbody tr {
+  background: white;
+  transition: all 0.3s ease;
+}
+
+.funciones-table tbody tr:hover {
+  background: rgba(231, 76, 60, 0.05);
+  transform: translateX(5px);
+}
+
+.funciones-table td {
+  padding: 1.25rem 1rem;
+  font-size: 0.9rem;
+  color: #2c3e50;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.pelicula-cell {
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.precio-cell {
+  font-weight: 600;
+  color: #27ae60;
+}
+
+.id-cell {
+  color: #7f8c8d;
+  font-size: 0.85rem;
+}
+
+/* Badges */
+.formato-badge {
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.formato-2d {
+  background: #3498db;
+  color: white;
+}
+
+.formato-3d {
+  background: #9b59b6;
+  color: white;
+}
+
+.formato-imax {
+  background: #e74c3c;
+  color: white;
+}
+
+.idioma-badge {
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: #34495e;
+  color: white;
+  display: inline-block;
+}
+
+.estado-badge {
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.estado-activa {
+  background: #2ecc71;
+  color: white;
+}
+
+.estado-agotada {
+  background: #e74c3c;
+  color: white;
+}
+
+/* Actions */
+.funciones-actions {
+  margin-bottom: 2rem;
+}
+
+.funciones-actions h3 {
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 400;
+  margin-bottom: 1rem;
+}
+
+.actions-buttons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.action-btn {
+  background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+  border: none;
+  color: white;
+  padding: 0.9rem 2rem;
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(231, 76, 60, 0.3);
+}
+
+.action-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(231, 76, 60, 0.5);
+}
+
+.edit-btn {
+  background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+}
+
+.delete-btn {
+  background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+}
+
+.details-btn {
+  background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+}
+
+/* Pagination */
+.funciones-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.pagination-btn {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  padding: 0.75rem 1.25rem;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.pagination-btn:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.pagination-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pagination-numbers {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.page-number {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.page-number:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.page-number.active {
+  background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+  border-color: #e74c3c;
+  box-shadow: 0 4px 15px rgba(231, 76, 60, 0.3);
+}
+
+.show-all-btn {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.show-all-btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .funciones-content {
+    padding: 100px 2rem 2rem 2rem;
+  }
+
+  .funciones-title {
+    font-size: 2.5rem;
+  }
+
+  .funciones-table-container {
+    overflow-x: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .page-container,
+  .page-container.sidebar-collapsed {
+    margin-left: 0;
+  }
+
+  .funciones-content {
+    padding: 100px 1.5rem 2rem 1.5rem;
+  }
+
+  .funciones-title {
+    font-size: 2rem;
+  }
+
+  .funciones-table {
+    min-width: 800px;
+  }
+
+  .actions-buttons {
+    flex-direction: column;
+  }
+
+  .action-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .funciones-pagination {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 480px) {
+  .funciones-title {
+    font-size: 1.75rem;
+  }
+
+  .nueva-funcion-btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
